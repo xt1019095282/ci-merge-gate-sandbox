@@ -1,2 +1,3 @@
-# ci-merge-gate-sandbox
-Synthetic verification of GitHub Actions required merge checks.
+# CI merge gate sandbox
+
+Synthetic fixture to verify that a failed required GitHub Actions job blocks a pull request.
